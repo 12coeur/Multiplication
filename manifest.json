@@ -1,0 +1,38 @@
+{
+  "name": "Multiplications",
+  "short_name": "Multiplic.",
+  "description": "Réviser les tables de multiplication en jouant à la roulette.",
+  "id": "/Multiplication/",
+  "start_url": "/Multiplication/",
+  "scope": "/Multiplication/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#4CAF50",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/Multiplication/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Multiplication/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Multiplication/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/Multiplication/icons/maskable-light-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
